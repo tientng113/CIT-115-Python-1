@@ -2,18 +2,35 @@
 # Assignment: Real Estate with Lists
 # Reflection:
 #
-# I liked this assignment because I learned how to store
-# many sales values in one list and calculate the results.
+# 1. What did you like about this assignment?
 #
-# The hardest part for me was understanding how to
-# calculate the median when the list has an odd or even
-# number of items.
+# I liked this assignment because I learned how to use
+# a list to store multiple property sales values. I also
+# enjoyed calculating the minimum, maximum, total, average,
+# median, and commission from the sales data.
 #
-# A list is a way to store many values in one variable.
-# I can add, remove, or change the values when I need to.
+# 2. What did you struggle with?
+#
+# The hardest part for me was calculating the median because
+# the formula is different depending on whether the list
+# contains an odd or even number of values. I also had to
+# make sure that the list was sorted correctly before
+# calculating the median.
+#
+# 3. What is a list?
+#
+# A list is a collection that allows me to store multiple
+# values in one variable. I can add, remove, change, and
+# sort the values in a list. Lists help me organize data
+# and make calculations easier.
+#
+# 4. How could you use a list in a previous assignment?
 #
 # In my previous Paint Job assignment, I could use a list
-# to keep track of painting costs for different customers.
+# to store painting costs for different customers. This
+# would allow me to calculate the total and average cost
+# of multiple painting jobs without creating a separate
+# variable for each customer.
 
 
 # Ask for a positive sales value and validate the input.
