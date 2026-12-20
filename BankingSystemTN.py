@@ -1,47 +1,29 @@
 # Name: Tien Nguyen
-# Assignment: Final Project - Banking System
+# Assignment: Real Estate with Lists
 # Reflection:
 #
 # 1. What did you like about this assignment?
-#
-# What I liked most about this assignment was creating a banking
-# system that has practical uses in everyday life. I enjoyed
-# creating different functions that allow users to deposit money,
-# withdraw money, check their balance, calculate interest, and
-# view their transaction history. I also liked that the program
-# automatically creates a bank statement when the user exits.
-# It was interesting to see how different parts of my code worked
-# together to create a complete program.
+# I liked this assignment because I learned how to store
+# multiple property sales values in one list and calculate
+# the minimum, maximum, total, average, median, and commission.
 #
 # 2. What did you struggle with?
+# The hardest part for me was calculating the median when
+# the list contained an odd or even number of values.
+# I also had to make sure the list was sorted correctly.
 #
-# The most difficult part for me was making sure that the account
-# balance was updated correctly after each transaction. I also
-# struggled with handling invalid inputs, such as negative numbers
-# and letters. Another challenge was preventing users from
-# withdrawing more money than they had in their accounts.
-# Formatting the transaction history and saving it to a text
-# file were also challenging. These problems helped me understand
-# the importance of checking and testing my code carefully.
+# 3. What is a list and how does it work?
+# A list is a collection that stores multiple values in one
+# variable. Each value has an index that starts from zero.
+# I can add values using append(), access values by their
+# index, and use sort() to arrange them in order.
 #
-# 3. What did you learn this semester, and how did previous
-# coding assignments prepare you for this project?
-#
-# This semester, I learned how to write Python programs using
-# variables, conditional statements, loops, functions, lists,
-# and file handling. Earlier assignments helped me understand
-# how to receive user input and perform mathematical calculations.
-# The loop assignments prepared me to create a menu that repeats
-# until the user chooses to exit. The function assignments helped
-# me divide my banking system into smaller and more organized
-# sections. Learning about lists helped me store and display
-# transaction history. Previous assignments involving files helped
-# me create and save a bank statement. I also learned how to
-# handle errors and prevent invalid inputs from causing problems.
-# Before taking this course, I did not feel very confident
-# writing Python programs. After completing this final project,
-# I have a better understanding of programming and how to apply
-# my knowledge to practical situations.
+# 4. Give an example of how a list could be used in one
+# of your previous projects.
+# In my previous Paint Job assignment, I could use a list
+# to store painting costs for different customers. I could
+# then calculate the total and average cost of all painting
+# jobs without creating separate variables for each customer.
 
 
 # Get a valid positive number from the user.
